@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Dan Simons</title>
+<link rel="canonical" href="https://dansimons.dev/">
+<script>
+  // Before this repository has its own domain, GitHub shows it under dansimons.dev. Go home then, not in a loop.
+  const path = location.hostname === 'dansimons.dev' ? '/' : location.pathname + location.search + location.hash
+  location.replace('https://dansimons.dev' + path)
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://dansimons.dev/"></noscript>
+<style>body{background:#101010;color:#f2f2f2;font-family:monospace;padding:24px}a{color:inherit}</style>
+<p>This site is at <a href="https://dansimons.dev/">dansimons.dev</a>.</p>
+</html>
