@@ -5,8 +5,10 @@
 <title>Dan Simons</title>
 <link rel="canonical" href="https://dansimons.dev/">
 <script>
+  // Tells the visit counter on dansimons.dev that the visitor came from Instagram, where this address is used.
+  const tag = '?utm_source=instagram&utm_campaign=instagram'
   // Before this repository has its own domain, GitHub shows it under dansimons.dev. Go home then, not in a loop.
-  const path = location.hostname === 'dansimons.dev' ? '/' : location.pathname + location.search + location.hash
+  const path = location.hostname === 'dansimons.dev' ? '/' : location.pathname + tag + location.search.replace('?', '&') + location.hash
   location.replace('https://dansimons.dev' + path)
 </script>
 <noscript><meta http-equiv="refresh" content="0; url=https://dansimons.dev/"></noscript>
